@@ -1,5 +1,31 @@
 # Telegram Notifications Bot - Setup Guide
 
+## ⚠️ Fly.io Deployment: Payment Info Required
+
+**Important:** Fly.io now requires a credit card on file, even for free tier usage. 
+
+**Don't worry** - You won't be charged! Your bot will stay within free tier limits:
+- ✅ Free: 3 shared VMs (you need 1)
+- ✅ Free: 3GB storage (you need 1GB)  
+- ✅ Free: 160GB bandwidth
+
+### Add Payment Information First
+
+1. Visit billing page:
+   ```bash
+   flyctl open billing
+   ```
+   Or go to: https://fly.io/dashboard/mikeshakmakov-gmail-com/billing
+
+2. Add a credit card (required but won't be charged for free tier usage)
+
+3. Run deployment script:
+   ```bash
+   ./deploy.sh
+   ```
+
+---
+
 ## Prerequisites
 
 1. **Create a Telegram Bot:**
