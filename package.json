@@ -1,0 +1,26 @@
+{
+  "name": "telegram-notifications-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot that monitors muted channels and sends keyword-based notifications",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "setup": "node setup.js",
+    "test": "jest",
+    "quick-start": "./start.sh"
+  },
+  "keywords": ["telegram", "bot", "notifications", "monitoring"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "examples": {
+    "channels": [
+      {
+        "id": "-1001234567890",
+        "name": "Crypto News",
+        "description": "Channel ID format for public channels"
+      },
+      {
+        "id": "@channelname",
+        "name": "Public Channel",
+        "description": "Username format for public channels"
+      }
+    ],
+    "keywords": [
+      "bitcoin",
+      "ethereum",
+      "crypto news",
+      "market crash",
+      "bull run",
+      "altcoin",
+      "DeFi",
+      "NFT"
+    ],
+    "commands": {
+      "/start": "Initialize bot and register user",
+      "/add_channel -1001234567890": "Add channel by ID",
+      "/add_channel @cryptonews": "Add channel by username",
+      "/add_keyword bitcoin": "Add single word keyword",
+      "/add_keyword \"crypto market\"": "Add multi-word keyword with quotes",
+      "/remove_channel -1001234567890": "Remove channel from monitoring",
+      "/remove_keyword bitcoin": "Remove specific keyword",
+      "/list_channels": "Show all monitored channels",
+      "/list_keywords": "Show all configured keywords",
+      "/status": "Show bot status and statistics",
+      "/help": "Display help message"
+    },
+    "notification_format": {
+      "title": "🔔 Keyword Alert!",
+      "fields": [
+        "Keywords found: \"bitcoin\", \"price\"",
+        "Channel: @cryptonews",
+        "Message: Bitcoin price hits new high...",
+        "Time: 2024-01-15 14:30:25"
+      ]
+    }
+  },
+  "limits": {
+    "max_channels_per_user": 20,
+    "max_keywords_per_user": 50,
+    "message_check_interval": "30 seconds",
+    "message_truncation": "300 characters"
+  },
+  "tips": [
+    "Use specific keywords to reduce noise",
+    "Monitor active channels for best results",
+    "Keywords are case-insensitive by default",
+    "Use quotes for multi-word keywords",
+    "Get channel ID from @userinfobot",
+    "Bot must be added to private channels as admin"
+  ]
+}
